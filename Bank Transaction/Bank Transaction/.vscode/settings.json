@@ -1,0 +1,10 @@
+{
+<<<<<<< HEAD
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "java.compile.nullAnalysis.mode": "automatic"
+=======
+    "files.readonlyInclude": {
+        "**/.daml/unpacked-dars/**": true
+    }
+>>>>>>> 4fe0dcded60e062d224c183742ef2e6e02dd2d87
+}
