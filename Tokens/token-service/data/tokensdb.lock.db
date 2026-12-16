@@ -1,0 +1,6 @@
+#FileLock
+#Wed Dec 16 11:33:30 IST 2026
+hostName=10.110.160.255
+id=1a27d72dfbbacf61fd57b3746ac03a55ca72ce4897a
+method=file
+server=10.110.160.255\:52050

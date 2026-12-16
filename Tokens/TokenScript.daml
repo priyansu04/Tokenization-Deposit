@@ -1,0 +1,64 @@
+module TokenScript where
+
+import Token
+import Daml.Script
+
+setup : Script ()
+setup = do
+
+  -- Allocate parties
+  alice <- allocatePartyWithHint "Alice" (PartyIdHint "Alice")
+  bob   <- allocatePartyWithHint "Bob"   (PartyIdHint "Bob")
+
+  -- Alice mints 100 tokens for herself
+  aliceToken1 <- submit alice do
+    createAndExerciseCmd
+      (MintProposal with issuer = alice; owner = alice; amount = 100.0)
+      Mint
+
+  -- Alice mints 50 tokens for Bob
+  bobToken1 <- submit alice do
+    createAndExerciseCmd
+      (MintProposal with issuer = alice; owner = bob; amount = 50.0)
+      Mint
+
+  -- Alice mints another 200 tokens for herself
+  aliceToken2 <- submit alice do
+    createAndExerciseCmd
+      (MintProposal with issuer = alice; owner = alice; amount = 200.0)
+      Mint
+
+  -- Alice transfers 100 tokens to Bob
+  bobToken2 <- submit alice do
+    exerciseCmd aliceToken1 (Transfer with newOwner = bob)
+
+  -- Bob burns his 50 token contract
+  submit bob do
+    exerciseCmd bobToken1 Burn
+
+  -- Alice burns her 200 token contract
+  submit alice do
+    exerciseCmd aliceToken2 Burn
+
+  return ()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  

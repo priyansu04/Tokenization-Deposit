@@ -1,0 +1,51 @@
+module Token where
+
+template Token
+  with
+    issuer : Party
+    owner  : Party
+    amount : Decimal
+  where
+    signatory issuer
+    observer owner
+
+    choice Transfer : ContractId Token
+      with
+        newOwner     : Party
+        transferAmount : Decimal
+      controller owner
+      do
+        assert (transferAmount > 0.0)
+        assert (transferAmount <= amount)
+        if transferAmount == amount
+          then create this with owner = newOwner
+          else do
+            create this with amount = amount - transferAmount
+            create this with owner = newOwner; amount = transferAmount
+
+    choice Burn : Optional (ContractId Token)
+      with
+        burnAmount : Decimal
+      controller owner
+      do
+        assert (burnAmount > 0.0)
+        assert (burnAmount <= amount)
+        if burnAmount == amount
+          then return None
+          else do
+            cid <- create this with amount = amount - burnAmount
+            return (Some cid)
+
+template MintProposal
+  with
+    issuer : Party
+    owner  : Party
+    amount : Decimal
+  where
+    signatory issuer
+
+    choice Mint : ContractId Token
+     controller issuer
+     do
+    assert (amount > 0.0)
+    create Token with issuer; owner; amount

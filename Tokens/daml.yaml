@@ -1,0 +1,12 @@
+sdk-version: 3.4.11
+name: tokens
+source: .
+parties:
+  - Alice
+  - Bob
+version: 1.0.0
+dependencies:
+  - daml-prim
+  - daml-stdlib
+  - daml-script
+start-navigator: false

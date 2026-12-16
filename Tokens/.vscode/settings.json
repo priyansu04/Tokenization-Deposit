@@ -1,0 +1,6 @@
+{
+    "files.readonlyInclude": {
+        "**/.daml/unpacked-dars/**": true
+    },
+    "java.compile.nullAnalysis.mode": "automatic"
+}

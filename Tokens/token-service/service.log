@@ -1,0 +1,41 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2026-09-07T11:39:54.914+05:30  INFO 10768 --- [           main] com.tokens.TokenApplication              : Starting TokenApplication v1.0.0 using Java 17.0.19 with PID 10768 (C:\Users\priyanra\Tokens\token-service\target\token-service-1.0.0.jar started by priyanra in c:\Users\priyanra\Tokens)
+2026-09-07T11:39:54.923+05:30  INFO 10768 --- [           main] com.tokens.TokenApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-09-07T11:39:56.592+05:30  INFO 10768 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-09-07T11:39:56.923+05:30  INFO 10768 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 299 ms. Found 1 JPA repository interface.
+2026-09-07T11:39:58.164+05:30  INFO 10768 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-09-07T11:39:58.181+05:30  INFO 10768 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-09-07T11:39:58.182+05:30  INFO 10768 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-09-07T11:39:58.272+05:30  INFO 10768 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-09-07T11:39:58.274+05:30  INFO 10768 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3136 ms
+2026-09-07T11:39:58.324+05:30  INFO 10768 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-09-07T11:39:59.002+05:30  INFO 10768 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:file:./data/tokensdb user=SA
+2026-09-07T11:39:59.008+05:30  INFO 10768 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-09-07T11:39:59.025+05:30  INFO 10768 --- [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:./data/tokensdb'
+2026-09-07T11:39:59.320+05:30  INFO 10768 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-09-07T11:39:59.510+05:30  INFO 10768 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-09-07T11:39:59.623+05:30  INFO 10768 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-09-07T11:40:00.220+05:30  INFO 10768 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-09-07T11:40:01.632+05:30  INFO 10768 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-09-07T11:40:01.705+05:30  INFO 10768 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-09-07T11:40:02.221+05:30  INFO 10768 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+??  Party already exists or could not allocate: Alice
+??  Party already exists or could not allocate: Bob
+2026-09-07T11:40:04.076+05:30  WARN 10768 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-09-07T11:40:04.129+05:30  WARN 10768 --- [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 86c28fc1-23d5-418f-9980-6a02777d7384
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-09-07T11:40:04.634+05:30  INFO 10768 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@75364777, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@48028e11, org.springframework.security.web.context.SecurityContextHolderFilter@59294f29, org.springframework.security.web.header.HeaderWriterFilter@47cce306, org.springframework.web.filter.CorsFilter@36117f63, org.springframework.security.web.csrf.CsrfFilter@60f9fb56, org.springframework.security.web.authentication.logout.LogoutFilter@32441ed4, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@30c96ea9, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@62a9d176, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1227862a, org.springframework.security.web.access.ExceptionTranslationFilter@37edb7fa, org.springframework.security.web.access.intercept.AuthorizationFilter@547d3e8e]
+2026-09-07T11:40:05.047+05:30  INFO 10768 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-09-07T11:40:05.091+05:30  INFO 10768 --- [           main] com.tokens.TokenApplication              : Started TokenApplication in 11.235 seconds (process running for 12.217)
