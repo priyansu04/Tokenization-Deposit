@@ -2,6 +2,7 @@ target/
 .idea/
 *.class
 *.jar
+*.war
 *.log
 *.db
 *.lock.db
